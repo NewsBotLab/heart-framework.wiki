@@ -14,6 +14,8 @@ UTF-8 is the default and does not need to be passed as template argument.
 
 **You cannot mismatch encodings, not even after the json has been parsed.**
 
+Parsing/Serialization supports single-value types, array-types and associative-array types as well.
+
 ## Parsing a string to JSON (Unsafe)
 
 ```d
